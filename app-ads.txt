@@ -1,1 +1,1 @@
-google.com, pub-8547261568807416, DIRECT, f08c47fec0942fa0
+# AdMob kaldirildi; reklam agi Unity Ads. Unity satiri (seller ID) Unity Dashboard > Monetization > Settings > app-ads.txt bolumunden eklenecek.
