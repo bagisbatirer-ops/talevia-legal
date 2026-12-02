@@ -1,1 +1,1 @@
-# AdMob kaldirildi; reklam agi Unity Ads. Unity satiri (seller ID) Unity Dashboard > Monetization > Settings > app-ads.txt bolumunden eklenecek.
+unity.com, 161965380, DIRECT, 96cabb5fbdde37a7
